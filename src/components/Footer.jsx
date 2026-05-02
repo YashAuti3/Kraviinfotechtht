@@ -5,6 +5,7 @@ function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
 
+        
         <div>
           <h2>Kravi Travel</h2>
           <p>Your complete travel ecosystem.</p>
